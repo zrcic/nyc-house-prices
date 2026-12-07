@@ -1,0 +1,12 @@
+torch
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+jupyter
+scikit-learn
+xgboost
+lightgbm
+gradio
+tqdm
